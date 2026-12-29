@@ -12,7 +12,7 @@ investigation backed by the [WhoisToolkit](https://whoistoolkit.com) API.
   `/whoistoolkit:investigate-domain`, `/whoistoolkit:phishing-triage`, `/whoistoolkit:brand-protection`,
   `/whoistoolkit:registrant-pivot`, `/whoistoolkit:attack-surface`.
 - **An `osint-investigator` agent** that runs longer investigations without filling the main conversation.
-- **A credit guard**: Claude asks you before a bulk lookup of more than 10 items and before creating a monitor
+- **Credit care**: the playbooks and the agent ask you before large lookups and before creating a monitor
   (monitors are charged daily).
 
 Lookups are charged to your WhoisToolkit account's credits at standard API prices.

@@ -20,8 +20,5 @@
     "brand-protection",
     "attack-surface"
   ],
-  "privacyPolicyUrl": "https://whoistoolkit.com/privacy",
-  "network": {
-    "hosts": ["api.whoistoolkit.com"]
-  }
+  "privacyPolicyUrl": "https://whoistoolkit.com/privacy"
 }
