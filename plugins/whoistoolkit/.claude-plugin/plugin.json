@@ -20,5 +20,7 @@
     "brand-protection",
     "attack-surface"
   ],
-  "privacyPolicyUrl": "https://whoistoolkit.com/privacy"
+  "privacyPolicyUrl": "https://whoistoolkit.com/privacy",
+  "supportUrl": "https://whoistoolkit.com/contact",
+  "documentationUrl": "https://whoistoolkit.com/docs#ai-assistants"
 }

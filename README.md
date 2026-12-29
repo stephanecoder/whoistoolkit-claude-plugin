@@ -28,7 +28,7 @@ The first time a WhoisToolkit tool is needed, Claude Code asks you to sign in (o
 `whoistoolkit`). You sign in to your WhoisToolkit dashboard and approve the connection; it gets its own API key,
 listed on your API keys page as "Claude Code (connected app)", and revoking that key disconnects it.
 
-Need an account? See https://whoistoolkit.com/contact.
+Need an account? Get in touch at [whoistoolkit.com/contact](https://whoistoolkit.com/contact).
 
 ## Links
 
