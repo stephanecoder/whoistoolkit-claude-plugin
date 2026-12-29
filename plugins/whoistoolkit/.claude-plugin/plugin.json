@@ -1,0 +1,27 @@
+{
+  "name": "whoistoolkit",
+  "displayName": "WhoisToolkit",
+  "version": "0.2.0",
+  "description": "WHOIS, history, reverse WHOIS, DNS, certificates, IP, email and threat lookups as tools, with investigation playbooks and an OSINT investigator agent. Sign in with your WhoisToolkit account.",
+  "author": {
+    "name": "WhoisToolkit",
+    "url": "https://whoistoolkit.com"
+  },
+  "homepage": "https://whoistoolkit.com",
+  "repository": "https://github.com/stephanecoder/whoistoolkit-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "whois",
+    "rdap",
+    "dns",
+    "osint",
+    "threat-intelligence",
+    "phishing",
+    "brand-protection",
+    "attack-surface"
+  ],
+  "privacyPolicyUrl": "https://whoistoolkit.com/privacy",
+  "network": {
+    "hosts": ["api.whoistoolkit.com"]
+  }
+}

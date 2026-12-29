@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "whoistoolkit": {
+      "type": "http",
+      "url": "${WHOISTOOLKIT_MCP_URL:-https://api.whoistoolkit.com/mcp}"
+    }
+  }
+}

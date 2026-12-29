@@ -1,0 +1,12 @@
+{
+  "name": "whoistoolkit",
+  "description": "WhoisToolkit plugins: domain, DNS, IP and threat investigation for Claude Code",
+  "owner": { "name": "WhoisToolkit", "url": "https://whoistoolkit.com" },
+  "plugins": [
+    {
+      "name": "whoistoolkit",
+      "source": "./plugins/whoistoolkit",
+      "description": "WhoisToolkit API as tools, plus investigation playbooks: domain profile, phishing triage, brand protection, registrant pivot and attack surface"
+    }
+  ]
+}
